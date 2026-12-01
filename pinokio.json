@@ -1,0 +1,7 @@
+{
+  "title": "OFEK",
+  "description": "[Mac Apple Silicon] A free, playful cinema console for LTX-2.3. Tick a character, a place, a period, a light, a camera move: OFEK writes the shot, LTX makes the video. Created by Joseph, a film production technician.",
+  "icon": "icon.png",
+  "platform": "darwin",
+  "arch": "arm64"
+}

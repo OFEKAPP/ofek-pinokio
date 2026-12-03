@@ -49,9 +49,9 @@ Tes plans sont dans le dossier de ce lanceur, dans `app/sorties` (un dossier par
 
 ## Privacy / Vie privée
 
-OFEK runs only on your Mac. It listens only on 127.0.0.1 (your own computer). Once a day at most, it reads the latest version number on
+OFEK runs only on your Mac. It listens only on 127.0.0.1 (your own computer). Once an hour at most, it reads the latest version number on
 GitHub, for the "Update available" button; nothing about you or your work is sent.
-OFEK ne tourne que sur ton Mac. Il n'écoute que 127.0.0.1 (ton propre ordinateur). Une fois par jour au plus, il lit sur GitHub le numéro
+OFEK ne tourne que sur ton Mac. Il n'écoute que 127.0.0.1 (ton propre ordinateur). Une fois par heure au plus, il lit sur GitHub le numéro
 de la dernière version, pour le bouton « Mise à jour disponible » ; rien sur toi ni sur ton travail n'est envoyé.
 
 ## Licences

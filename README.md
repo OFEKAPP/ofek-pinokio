@@ -29,8 +29,14 @@ Chaque vidéo est faite par une IA : dis-le quand tu la partages, et ne fais jam
    This is a large download: it can take a while. / Lis et accepte la fenêtre des licences, puis OFEK télécharge son code, ses
    environnements Python et ses modèles. C'est un gros téléchargement : ça peut prendre un moment.
 2. **Start**, then **Open OFEK**. / **Start**, puis **Open OFEK**.
-3. **Update** — gets the latest OFEK. Your videos, projects and models are kept. / Récupère la dernière version d'OFEK. Tes
-   vidéos, tes projets et les modèles sont gardés.
+3. **Update** — gets the latest OFEK. Your videos, projects and models are kept. Pinokio shows **Update** only when OFEK is
+   stopped, so: / Récupère la dernière version d'OFEK. Tes vidéos, tes projets et les modèles sont gardés. Pinokio n'affiche
+   **Update** que quand OFEK est arrêté, donc :
+   - if OFEK is running, click the small **■** next to **Terminal** to stop it; / si OFEK tourne, clique sur le petit **■** à
+     côté de **Terminal** pour l'arrêter ;
+   - click **Update** and wait for « OFEK is installed »; / clique sur **Update** et attends « OFEK is installed » ;
+   - click **Start** (if nothing happens, click **▶ Run** at the top), then **Open OFEK**. / clique sur **Start** (si rien ne
+     se passe, clique sur **▶ Run** en haut), puis sur **Open OFEK**.
 4. **Reset** — if something breaks: reinstalls only the Python environments (your videos, projects and models are kept), then
    click **Install**. / En cas de souci : réinstalle seulement les environnements Python (vidéos, projets et modèles gardés),
    puis clique sur **Install**.

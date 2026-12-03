@@ -29,8 +29,8 @@ Chaque vidéo est faite par une IA : dis-le quand tu la partages, et ne fais jam
    This is a large download: it can take a while. / Lis et accepte la fenêtre des licences, puis OFEK télécharge son code, ses
    environnements Python et ses modèles. C'est un gros téléchargement : ça peut prendre un moment.
 2. **Start**, then **Open OFEK**. / **Start**, puis **Open OFEK**.
-3. **Update** — gets the latest OFEK. Your videos, projects and models are kept. / Récupère la dernière version d'OFEK. Tes
-   vidéos, tes projets et les modèles sont gardés.
+3. **Update** — gets the latest OFEK (it stops OFEK first if it is running). Your videos, projects and models are kept. /
+   Récupère la dernière version d'OFEK (il arrête d'abord OFEK s'il tourne). Tes vidéos, tes projets et les modèles sont gardés.
 4. **Reset** — if something breaks: reinstalls only the Python environments (your videos, projects and models are kept), then
    click **Install**. / En cas de souci : réinstalle seulement les environnements Python (vidéos, projets et modèles gardés),
    puis clique sur **Install**.
@@ -49,9 +49,9 @@ Tes plans sont dans le dossier de ce lanceur, dans `app/sorties` (un dossier par
 
 ## Privacy / Vie privée
 
-OFEK runs only on your Mac. It listens only on 127.0.0.1 (your own computer). Once a day at most, it reads the latest version number on
+OFEK runs only on your Mac. It listens only on 127.0.0.1 (your own computer). Once an hour at most, it reads the latest version number on
 GitHub, for the "Update available" button; nothing about you or your work is sent.
-OFEK ne tourne que sur ton Mac. Il n'écoute que 127.0.0.1 (ton propre ordinateur). Une fois par jour au plus, il lit sur GitHub le numéro
+OFEK ne tourne que sur ton Mac. Il n'écoute que 127.0.0.1 (ton propre ordinateur). Une fois par heure au plus, il lit sur GitHub le numéro
 de la dernière version, pour le bouton « Mise à jour disponible » ; rien sur toi ni sur ton travail n'est envoyé.
 
 ## Licences

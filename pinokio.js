@@ -32,6 +32,10 @@ module.exports = {
             icon: 'fa-solid fa-terminal',
             text: "Terminal",
             href: "start.js",
+          }, {
+            icon: "fa-solid fa-plug",
+            text: "Update",
+            href: "update.js",
           }]
         } else {
           return [{
@@ -39,6 +43,10 @@ module.exports = {
             icon: 'fa-solid fa-terminal',
             text: "Terminal",
             href: "start.js",
+          }, {
+            icon: "fa-solid fa-plug",
+            text: "Update",
+            href: "update.js",
           }]
         }
       } else if (running.update) {

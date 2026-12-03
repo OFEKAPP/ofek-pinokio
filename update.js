@@ -1,15 +1,9 @@
 module.exports = {
   run: [
     {
-      method: "script.stop",
-      params: {
-        uri: "start.js"
-      }
-    },
-    {
       method: "shell.run",
       params: {
-        message: "sleep 3 && git pull"
+        message: "git pull"
       }
     },
     {

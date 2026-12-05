@@ -1,4 +1,4 @@
-# OFEK (2.2.2)
+# OFEK (2.2.3)
 
 [![Install with Pinokio](https://badges.pinokio.co/install.svg)](https://pinokio.co/resolve?url=https://github.com/OFEKAPP/ofek-pinokio)
 

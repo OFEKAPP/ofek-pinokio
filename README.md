@@ -1,10 +1,12 @@
-# OFEK (2.2.1)
+# OFEK (2.2.2)
 
 [![Install with Pinokio](https://badges.pinokio.co/install.svg)](https://pinokio.co/resolve?url=https://github.com/OFEKAPP/ofek-pinokio)
 
 ![OFEK](icon.png)
 
 **A free and playful tool that helps you use LTX-2, on Apple Silicon Macs. Created by Joseph, a film production technician.**
+
+OFEK's brain, **NOA4B**, comes in a single file.
 
 *Un outil gratuit et ludique qui t'aide à utiliser LTX-2, sur les Mac Apple Silicon. Créé par Joseph, technicien en production cinématographique.*
 

@@ -8,6 +8,8 @@
 
 Also on Hugging Face: [OFEKAPP/OFEK](https://huggingface.co/OFEKAPP/OFEK) · For kids: [OFEKAPP/OFEK-Kids](https://huggingface.co/OFEKAPP/OFEK-Kids)
 
+Instagram: [@ofekapp](https://www.instagram.com/ofekapp/)
+
 OFEK's brain, **NOA4B**, comes in a single file.
 
 *Un outil gratuit et ludique qui t'aide à utiliser LTX-2, sur les Mac Apple Silicon. Créé par Joseph, technicien en production cinématographique.*
